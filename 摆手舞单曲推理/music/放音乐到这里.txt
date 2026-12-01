@@ -1,0 +1,14 @@
+把要分析的音频直接放进本文件夹（music/），支持：
+
+    .mp3  .ogg  .wav  .flac  .m4a  .aac  .wma
+
+一次只放一个文件，然后在上层目录运行：
+
+    python3 predict.py
+
+如果放了多个，需要用参数指定其中一个：
+
+    python3 predict.py --dir music        # 会列出候选让你选
+    python3 predict.py music/某个歌.mp3   # 直接指定
+
+注意：本文件夹里的音频不会被提交到 git（.gitignore 已排除 *.mp3 等）。
